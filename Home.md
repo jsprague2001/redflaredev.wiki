@@ -1,17 +1,12 @@
 Welcome to the redflaredev wiki!
 
 
-1. Understand The Problem
+# 1. Understand The Problem
 
 The most critical part of designing any solution is to understand the problem you're trying to solve. 
 
 To become that intimate with the problem, 
 talk to your end users - to understand their workflow and how they think your solution should work.
-
-A. The ability to quickly graphically represent relationships between data.
-A. Reduce license costs for basic visualizations that don’t need “edit” capabilities.
-A. Too much time is spent prepping data for tableau.  Feed simple data for simple charts. Let something else do the hard work.
-A. Entity Relationships are hard to manage in excel
 
 People are great at improving or making suggestions once a solution is in place. 
 When nothing is there, most people can only think of a high level “wish list.” 
