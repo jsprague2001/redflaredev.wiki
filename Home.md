@@ -1,7 +1,7 @@
-Welcome to the redflaredev wiki!
+# Welcome to the redflaredev wiki!
 
 
-# 1. Understand The Problem
+## # 1. Understand The Problem
 
 The most critical part of designing any solution is to understand the problem you're trying to solve. 
 
@@ -19,7 +19,7 @@ you are trying to solve.
 
 * Make fast, calculated decisions during the build process.
 
-2. See How Others Have Solved It
+## # 2. See How Others Have Solved It
 
 Regardless of how unique you think your problem or solution is, it's likely that someone has attempted to solve it before. 
 
@@ -29,7 +29,7 @@ Check with your stakeholders to see if their approach works.
 Key: Most importantly, list what works and what doesn’t work about the way competitors have approached the problem. 
 This will help you learn from other’s mistakes.
 
-3. Identify How You Will Solve The Problem
+## 3. Identify How You Will Solve The Problem
 
 After you have become familiar with the “what” and the “why,” then “how” is the next logical question.
 
@@ -58,7 +58,7 @@ or if you're going to build it yourselves, etc.
 Key: The key deliverable from this step will be a list of high-level solution components 
 (a product backlog) along with how they will be built and their dependencies.
 
-4. Create A Realistic Product Plan Or Road Map
+## 4. Create A Realistic Product Plan Or Road Map
 
 Now comes the fun part. With the product backlog, you have a good view of your features and how you can deliver them. 
 Start with the infrastructure items, as you'll need these in order to do anything else. 
